@@ -67,7 +67,7 @@ AOZORA_DEFAULT_SOURCE = "https://www.aozora.gr.jp/index_pages/person879.html"  #
 AUTO_FILL_TARGET = int(os.environ.get("AOZORA_WORKS_TARGET", "200"))
 EN_MAP_FILE = DATA / "en_map.json"
 _CODEX_LABEL_TIMEOUT = int(os.environ.get("AOZORA_CODEX_LABEL_TIMEOUT", "25"))
-_CODEX_CHUNK_TIMEOUT = int(os.environ.get("AOZORA_CODEX_CHUNK_TIMEOUT", "45"))
+_CODEX_CHUNK_TIMEOUT = int(os.environ.get("AOZORA_CODEX_CHUNK_TIMEOUT", "180"))
 _LOCAL_LLM_TIMEOUT = int(os.environ.get("AOZORA_LOCAL_LLM_TIMEOUT", "20"))
 _CHUNK_LIMIT = int(os.environ.get("AOZORA_CHUNK_LIMIT", "3000"))
 
@@ -554,7 +554,7 @@ def _translate_chunk(
         f"{intro_instruction}\n"
         f"title: {title_en}\nauthor: {author_en}\n\nTEXT:\n{chunk}"
     )
-    codex_timeout = min(max(_CODEX_CHUNK_TIMEOUT, len(chunk) // 1000 * 15), 90)
+    codex_timeout = max(_CODEX_CHUNK_TIMEOUT, len(chunk) // 1000 * 15)
     raw = _ask_codex(prompt, timeout=codex_timeout)
     data = json.loads(raw[raw.find("{") : raw.rfind("}") + 1])
     return str(data.get("translation_en", "")).strip(), str(data.get("introduction_en", "")).strip()
