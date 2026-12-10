@@ -153,8 +153,6 @@ class QAGateConfig:
         default_factory=lambda: [
             "translation failed",
             "as an ai",
-            "i can't",
-            "i cannot",
         ]
     )
 

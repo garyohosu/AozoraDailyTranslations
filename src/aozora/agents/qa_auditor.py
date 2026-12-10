@@ -10,13 +10,13 @@ from aozora.models import FetchResult, QAGateConfig, QAResult
 # 青空文庫アーティファクトパターン（英訳後に残存してはいけない記号）
 _ARTIFACT_PATTERNS = re.compile(r"《|》|｜|［＃[^］]*］")
 
-# 禁止ボイラープレートフレーズ（大文字小文字を無視）
-_DEFAULT_FORBIDDEN = [
-    "translation failed",
-    "as an ai",
-    "i can't",
-    "i cannot",
-]
+# 翻訳要求への拒否を判定する。作品中の一般的な否定表現は対象にしない。
+_REFUSAL = re.compile(
+    r"\bi\s+(?:can(?:not|'t|’t)|am unable to)\s+"
+    r"(?:translate|complete|fulfill|process|provide)\b"
+    r"(?:[^.!?\n]{0,100}\b(?:translation|translate|text|request|task)\b)",
+    re.IGNORECASE,
+)
 
 
 class QAAuditor:
@@ -89,4 +89,6 @@ class QAAuditor:
         for phrase in self.config.forbidden_phrases:
             if phrase.lower() in lower:
                 return "FAIL"
+        if _REFUSAL.search(text):
+            return "FAIL"
         return "PASS"
