@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-10",
+  "run_datetime_jst": "2026-12-10T09:36:01.335036+09:00",
+  "attempts": [
+    {
+      "index": 152,
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card51215.html",
+      "result": "SUCCESS",
+      "reason": "",
+      "output_path": "/home/garyo/.openclaw/workspace/AozoraDailyTranslations/works/2026-12-10-shanghai-travelogue/index.html"
+    }
+  ],
+  "final_status": "SUCCESS",
+  "api_cost_usd": 0.0
+}
