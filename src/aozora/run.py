@@ -394,6 +394,11 @@ def _ask_codex(prompt: str, timeout: int = 600) -> str:
         ) as tf:
             output_file = tf.name
 
+        # OpenClaw may inject an unrelated API key. Use the Codex CLI's
+        # existing ChatGPT login, independently of the parent environment.
+        codex_env = os.environ.copy()
+        codex_env.pop("OPENAI_API_KEY", None)
+        codex_env.pop("CODEX_API_KEY", None)
         res = subprocess.run(
             [codex_bin, "exec", "--output-last-message", output_file, "-"],
             input=prompt,
@@ -401,6 +406,7 @@ def _ask_codex(prompt: str, timeout: int = 600) -> str:
             text=True,
             encoding="utf-8",
             timeout=timeout,
+            env=codex_env,
             shell=(os.name == "nt"),
         )
         if res.returncode != 0:
