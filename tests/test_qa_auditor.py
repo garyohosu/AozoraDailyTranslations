@@ -203,12 +203,15 @@ class TestBoilerplateGate:
     def test_pass_normal_translation(self, auditor):
         assert auditor._check_boilerplate("The old man walked slowly through the gate.") == "PASS"
 
-    @pytest.mark.parametrize("text", [
-        "I cannot remember what else.",
-        "I cannot say how many times I repeated it.",
-        "I can't return home.",
-        "I cannot help taking an interest in that state of mind.",
-    ])
+    @pytest.mark.parametrize(
+        "text",
+        [
+            "I cannot remember what else.",
+            "I cannot say how many times I repeated it.",
+            "I can't return home.",
+            "I cannot help taking an interest in that state of mind.",
+        ],
+    )
     def test_pass_literary_negation(self, auditor, text):
         assert auditor._check_boilerplate(text) == "PASS"
 
