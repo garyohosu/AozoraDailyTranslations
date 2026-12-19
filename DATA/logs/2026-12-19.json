@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-19",
+  "run_datetime_jst": "2026-12-19T09:05:23.247491+09:00",
+  "attempts": [
+    {
+      "index": 155,
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card3769.html",
+      "result": "SUCCESS",
+      "reason": "",
+      "output_path": "/home/garyo/.openclaw/workspace/AozoraDailyTranslations/works/2026-12-19-book-collecting/index.html"
+    }
+  ],
+  "final_status": "SUCCESS",
+  "api_cost_usd": 0.0
+}
