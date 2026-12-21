@@ -1,5 +1,5 @@
 {
-  "next_index": 158,
+  "next_index": 159,
   "status": "active",
   "skip_log": [
     {
@@ -7,6 +7,12 @@
       "index": 143,
       "card_url": "https://www.aozora.gr.jp/cards/000879/card60.html",
       "reason": "Duplicate modern-orthography edition of Hell Screen; published once from index 142."
+    },
+    {
+      "date_jst": "2026-12-21",
+      "index": 158,
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card24451.html",
+      "reason": "Already translated as the opening preface in Words of a Dwarf published on 2026-12-21."
     }
   ]
 }
