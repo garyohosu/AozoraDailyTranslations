@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-23",
+  "run_datetime_jst": "2026-12-23T09:17:19.523113+09:00",
+  "attempts": [
+    {
+      "index": 159,
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card161.html",
+      "result": "SUCCESS",
+      "reason": "",
+      "output_path": "/home/garyo/.openclaw/workspace/AozoraDailyTranslations/works/2026-12-23-the-wine-worm/index.html"
+    }
+  ],
+  "final_status": "SUCCESS",
+  "api_cost_usd": 0.0
+}
