@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-27",
+  "run_datetime_jst": "2026-12-27T09:07:11.655402+09:00",
+  "attempts": [
+    {
+      "index": 162,
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card159.html",
+      "result": "SUCCESS",
+      "reason": "",
+      "output_path": "/home/garyo/.openclaw/workspace/AozoraDailyTranslations/works/2026-12-27-shunkan/index.html"
+    }
+  ],
+  "final_status": "SUCCESS",
+  "api_cost_usd": 0.0
+}
