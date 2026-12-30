@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-30",
+  "run_datetime_jst": "2026-12-30T10:53:53.355511+09:00",
+  "attempts": [
+    {
+      "index": 165,
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card3801.html",
+      "result": "SUCCESS",
+      "reason": "",
+      "output_path": "/home/garyo/.openclaw/workspace/AozoraDailyTranslations/works/2026-12-30-loquacity/index.html"
+    }
+  ],
+  "final_status": "SUCCESS",
+  "api_cost_usd": 0.0
+}
