@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-31",
+  "run_datetime_jst": "2026-12-31T13:10:12.466112+09:00",
+  "attempts": [
+    {
+      "index": 166,
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card4313.html",
+      "result": "SUCCESS",
+      "reason": "",
+      "output_path": "/home/garyo/.openclaw/workspace/AozoraDailyTranslations/works/2026-12-31-ten-rules-for-writing-fiction/index.html"
+    }
+  ],
+  "final_status": "SUCCESS",
+  "api_cost_usd": 0.0
+}
