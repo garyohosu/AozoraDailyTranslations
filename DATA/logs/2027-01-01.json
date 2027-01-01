@@ -1,0 +1,15 @@
+{
+  "run_date": "2027-01-01",
+  "run_datetime_jst": "2027-01-01T15:57:52.415493+09:00",
+  "attempts": [
+    {
+      "index": 167,
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card4278.html",
+      "result": "SUCCESS",
+      "reason": "",
+      "output_path": "/home/garyo/.openclaw/workspace/AozoraDailyTranslations/works/2027-01-01-dramatizing-the-novel/index.html"
+    }
+  ],
+  "final_status": "SUCCESS",
+  "api_cost_usd": 0.0
+}
