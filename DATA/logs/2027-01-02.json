@@ -1,0 +1,15 @@
+{
+  "run_date": "2027-01-02",
+  "run_datetime_jst": "2027-01-02T09:00:23.482849+09:00",
+  "attempts": [
+    {
+      "index": 168,
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card3794.html",
+      "result": "SUCCESS",
+      "reason": "",
+      "output_path": "/home/garyo/.openclaw/workspace/AozoraDailyTranslations/works/2027-01-02-readers-of-fiction/index.html"
+    }
+  ],
+  "final_status": "SUCCESS",
+  "api_cost_usd": 0.0
+}
